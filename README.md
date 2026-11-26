@@ -5,9 +5,11 @@ This font file is basically my own version of Noto Sans, meant to support Latin 
 ## Note for all contributors and visitors
 This is the very first time using GitHub, making this font extension to upload it to here.
 
-Feel free to give feedback and suggestions so I can know if it needs any improvement! I've gotten better at making glyphs and smoother curves by self-teaching myself how to. The modifier glyphs are still not included, but I will add them when I have time to.
+Feel free to give feedback and suggestions so I can know if it needs any improvement! I've gotten better at making glyphs and smoother curves by self-teaching myself how to. I should hopefully be able to finish the whole font extension once I get better.
 
 ## Changelog
+v3.0: Added even more glyphs to Latin Extended-G including almost all modifier letters, combining diacritics, and currency symbols. Changed/visually tweaked some glyphs for improvement.
+
 v2.0: Added almost the entirety of Latin Extended-G, including some glyphs in Latin Extended-D, E, and F.
 
 v1.0: The very first version of the font.
