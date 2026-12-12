@@ -1,13 +1,17 @@
 # Dysphoric Sans
 
-This font file is basically my own version of Noto Sans, meant to support Latin Extended-G and other additional Unicode characters.
+This font file is basically my own version of Noto Sans, meant to support Latin extension blocks, and other additional Unicode characters.
 
 ## Note for all contributors and visitors
 This is the very first time using GitHub, making this font extension to upload it to here.
 
-Feel free to give feedback and suggestions so I can know if it needs any improvement! I've gotten better at making glyphs and smoother curves by self-teaching myself how to. I should hopefully be able to finish the whole font extension once I get better.
+Feel free to give feedback and suggestions so I can know if it needs any improvement! I've gotten better at making glyphs and smoother curves by self-teaching myself how to.
+
+I finally finished the whole font after so long! In the future there may be more Unicode proposals that I will add.
 
 ## Changelog
+v4.0: Added Cyrillic Extended-D, added more glyphs to other Latin extension blocks, combining diacritical marks, and more. Fixed some glyphs for improvement.
+
 v3.0: Added even more glyphs to Latin Extended-G including almost all modifier letters, combining diacritics, and currency symbols. Changed/visually tweaked some glyphs for improvement.
 
 v2.0: Added almost the entirety of Latin Extended-G, including some glyphs in Latin Extended-D, E, and F.
