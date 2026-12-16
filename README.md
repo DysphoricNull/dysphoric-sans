@@ -10,6 +10,8 @@ Feel free to give feedback and suggestions so I can know if it needs any improve
 I finally finished the whole font after so long! In the future there may be more Unicode proposals that I will add.
 
 ## Changelog
+v4.1: Fixed a couple of errors and improved some glyphs.
+
 v4.0: Added Cyrillic Extended-D, added more glyphs to other Latin extension blocks, combining diacritical marks, and more. Fixed some glyphs for improvement.
 
 v3.0: Added even more glyphs to Latin Extended-G including almost all modifier letters, combining diacritics, and currency symbols. Changed/visually tweaked some glyphs for improvement.
