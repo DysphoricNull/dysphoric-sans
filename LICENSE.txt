@@ -1,5 +1,5 @@
 Copyright (c) 2026, DysphoricNull,
-with Reserved Font Name Dysphoric Sans.
+with Reserved Font Name Noto Sans Extended.
 
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
